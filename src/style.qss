@@ -1,0 +1,169 @@
+/* ==========================
+   General background & text
+   ========================== */
+QWidget {
+    background-color: #2b2b2b;
+    color: whitesmoke;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 10pt;
+}
+
+/* ==========================
+   Buttons
+   ========================== */
+QPushButton {
+    background-color: #444444;
+    color: whitesmoke;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px;
+}
+QPushButton:hover {
+    background-color: #5a5a5a;
+}
+QPushButton:pressed, QPushButton:checked {
+    background-color: #45b2fa;
+    color: white;
+}
+
+/* ==========================
+   Labels
+   ========================== */
+QLabel {
+    color: whitesmoke;
+}
+
+/* ==========================
+   Line edits and text edits
+   ========================== */
+QLineEdit, QTextEdit {
+    background-color: #3c3c3c;
+    color: whitesmoke;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+/* ==========================
+   Combo boxes
+   ========================== */
+QComboBox {
+    background-color: #3c3c3c;
+    color: whitesmoke;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 2px 5px;
+}
+QComboBox QAbstractItemView {
+    background-color: #2b2b2b;
+    selection-background-color: #3498db;
+    color: whitesmoke;
+}
+
+/* ==========================
+   Tree widgets
+   ========================== */
+QTreeWidget {
+    background-color: #2b2b2b;
+    color: whitesmoke;
+    border: 1px solid #444444;
+}
+QTreeWidget::item {
+    padding: 4px;
+}
+/* QTreeWidget::item:selected {
+    border: 2px solid white;
+    color: whitesmoke;
+} */
+QTreeWidget::item:hover {
+    background-color: #5a5a5a;
+}
+QHeaderView::section {
+    background-color: #3c3c3c;
+    color: whitesmoke;
+    padding: 4px;
+    border: 1px solid #444444;
+}
+
+/* ==========================
+   List views & list widgets
+   ========================== */
+QListView, QListWidget {
+    background-color: #2b2b2b;
+    color: whitesmoke;
+    border: 1px solid #444444;
+}
+QListView::item:selected, QListWidget::item:selected {
+    background-color: #3498db;
+    color: white;
+}
+QListView::item:hover, QListWidget::item:hover {
+    background-color: #5a5a5a;
+}
+
+/* ==========================
+   Tabs
+   ========================== */
+QTabWidget::pane {
+    border: 1px solid #444444;
+    padding: 2px;
+}
+QTabBar::tab {
+    background-color: #3c3c3c;
+    color: whitesmoke;
+    padding: 6px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    min-width: 80px;
+}
+QTabBar::tab:selected {
+    background-color: #3498db;
+    color: white;
+}
+
+/* ==========================
+   Scrollbars (minimal subtle)
+   ========================== */
+/* Vertical scrollbar */
+QScrollBar:vertical {
+    background: #2b2b2b;      /* track/container */
+    width: 12px;
+    margin: 0px;
+}
+QScrollBar::handle:vertical {
+    background: #555555;      /* handle idle */
+    border-radius: 6px;
+    min-height: 20px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #3498db;      /* handle hover */
+}
+QScrollBar::sub-line:vertical, QScrollBar::add-line:vertical {
+    background: none;
+}
+
+/* Horizontal scrollbar */
+QScrollBar:horizontal {
+    background: #2b2b2b;      /* track/container */
+    height: 12px;
+    margin: 0px;
+}
+QScrollBar::handle:horizontal {
+    background: #555555;      /* handle idle */
+    border-radius: 6px;
+    min-width: 20px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: #3498db;      /* handle hover */
+}
+QScrollBar::sub-line:horizontal, QScrollBar::add-line:horizontal {
+    background: none;
+}
+
+/* ==========================
+   Optional: checkable QPushButtons (flags)
+   ========================== */
+QPushButton:checked {
+    background-color: #3498db;
+    color: white;
+}

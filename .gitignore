@@ -1,0 +1,50 @@
+# Files and directories to ignore in the repository
+*.pyc
+*.pyd
+*.c
+*.dll
+*.log
+
+1_*
+4_*/
+2_*/
+logs/
+# Files and directories to ignore in the repository
+*.pyc
+*.pyd
+*.c
+*.dll
+*.log
+*.txt
+*.csv
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.tif
+*.xml
+Thumbs.db
+/Blur/blur
+/data
+
+# Files and directories to ignore in the repository
+*.pyc
+*.pyd
+*.c
+*.dll
+*.log
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.zip
+*.iiq
+*.ckpt
+*.h5
+
+
+4_*/
+logs/
